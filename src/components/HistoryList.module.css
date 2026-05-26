@@ -1,0 +1,47 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--c-border);
+  animation: slideIn 0.2s ease;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.color {
+  flex: 1;
+  color: var(--c-text);
+  font-size: 12px;
+}
+
+.time {
+  color: var(--c-muted);
+  font-size: 11px;
+}
+
+.empty {
+  color: var(--c-muted);
+  font-size: 12px;
+  padding: 12px 0;
+}
